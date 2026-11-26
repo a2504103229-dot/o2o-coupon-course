@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# 原始数据和派生数据体积较大，不提交到 Git。
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# 本地配置、日志与训练模型。
+.env
+*.log
+models/
